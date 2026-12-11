@@ -2642,6 +2642,12 @@
   "sha": "d13560050203a331f716f8a64e75c4ff4c7ebb114f8c5a8fb856c4e7bb5acbba",
   "url": "https://wdfw.wa.gov/sites/default/files/2026-12/weekly-escapement-12-03-2026_2.pdf"
  },
+ "w:2026-12__weekly-escapement-12-10-2026.pdf": {
+  "bytes": 179794,
+  "fetched": "2026-12-11T07:23:24+00:00",
+  "sha": "053cff09ca370729e1b0c2cd23bce0e9e8c664e6602611fe6a76b217a7caa992",
+  "url": "https://wdfw.wa.gov/sites/default/files/2026-12/weekly-escapement-12-10-2026.pdf"
+ },
  "w:hatcheries__escapement__010319.pdf": {
   "bytes": 143893,
   "fetched": "2026-07-29T03:44:14+00:00",
